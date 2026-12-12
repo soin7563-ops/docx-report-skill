@@ -1,0 +1,19 @@
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 만들어진 보고서·임시 파일 (examples/output만 예외로 올린다)
+*.docx
+*.pdf
+!examples/output/*.docx
+!examples/output/*.pdf
+~$*
+
+# 에이전트·에디터·OS
+.omc/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
